@@ -15,8 +15,8 @@ minizip-ng/*:with_libcomp=False
 
 
 [conf]
-tools.build:cflags+=["-march=x86-64-v3", "-Wno-error"]
-tools.build:cxxflags+=["-march=x86-64-v3", "-Wno-error"]
+tools.build:cflags+=["-march=sandybridge", "-Wno-error"]
+tools.build:cxxflags+=["-march=sandybridge", "-Wno-error"]
 tools.build:cxxflags+=["-std=c++{{ os.getenv("CXX_VERSION") }}"]
 tools.build:cflags+=["-std=gnu17"]
 tools.gnu:extra_configure_args+=["--disable-silent-rules"]
